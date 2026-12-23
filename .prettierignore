@@ -13,3 +13,5 @@ src/data/release.json
 vercel.json
 # copied from the engine release by scripts/sync-release.ts
 src/content/docs
+# Google's Search Console file must stay byte for byte
+public/google*.html
