@@ -9,7 +9,8 @@ function pages(dir = DIST): string[] {
   return readdirSync(dir).flatMap((f) => {
     const p = join(dir, f);
     if (statSync(p).isDirectory()) return f === '_astro' ? [] : pages(p);
-    if (!f.endsWith('.html') || f === '404.html') return [];
+    // Google's Search Console file ends in .html but is not a page.
+    if (!f.endsWith('.html') || f === '404.html' || /^google[0-9a-f]+\.html$/.test(f)) return [];
     const route = p
       .slice(DIST.length)
       .replace(/\\/g, '/')
