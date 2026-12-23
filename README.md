@@ -28,8 +28,8 @@ The website introduces [Himawari Studio](https://github.com/PastelSalt/himawari-
 
 ## Screenshots
 
-| English (`/`) | 日本語 (`/ja`) |
-|---|---|
+| English (`/`)                                                   | 日本語 (`/ja`)                                                   |
+| --------------------------------------------------------------- | ---------------------------------------------------------------- |
 | <img src="docs/images/home-en.png" alt="The English home page"> | <img src="docs/images/home-ja.png" alt="The Japanese home page"> |
 
 ## Highlights
@@ -57,16 +57,16 @@ npm run dev
 npm run build
 ```
 
-| Command | What it does |
-|---|---|
-| `npm run lint` | ESLint and Prettier |
-| `npm run contrast` | Checks every text colour pair in `src/styles/tokens.css` against WCAG AA |
-| `npm test` | Unit tests, and the visit counter against PGlite with the real migrations |
-| `npm run budget` | Checks the JavaScript budget, after a build |
-| `npm run test:e2e` | Playwright with axe on the built site, served with the `vercel.json` headers: no errors, no CSP violations, no third-party requests, no cookies, no broken links |
-| `npm run preview` | Serves the built site the same way, at http://localhost:4321 |
-| `npm run og` | Remakes the share images and icons in `public/`; commit what it writes |
-| `npm run db:generate` | Writes a migration after a change to `src/server/db/schema.ts` |
+| Command               | What it does                                                                                                                                                     |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run lint`        | ESLint and Prettier                                                                                                                                              |
+| `npm run contrast`    | Checks every text colour pair in `src/styles/tokens.css` against WCAG AA                                                                                         |
+| `npm test`            | Unit tests, and the visit counter against PGlite with the real migrations                                                                                        |
+| `npm run budget`      | Checks the JavaScript budget, after a build                                                                                                                      |
+| `npm run test:e2e`    | Playwright with axe on the built site, served with the `vercel.json` headers: no errors, no CSP violations, no third-party requests, no cookies, no broken links |
+| `npm run preview`     | Serves the built site the same way, at http://localhost:4321                                                                                                     |
+| `npm run og`          | Remakes the share images and icons in `public/`; commit what it writes                                                                                           |
+| `npm run db:generate` | Writes a migration after a change to `src/server/db/schema.ts`                                                                                                   |
 
 ## How the build works
 
@@ -98,20 +98,20 @@ flowchart LR
 
 ## Where things are
 
-| Path | What's there |
-|---|---|
-| `src/pages/` | Pages; `ja/` holds the Japanese ones, `admin/` the admin panel. `api/` is the visit counter and the daily cron |
-| `src/components/home/` | The home page's sections |
-| `src/components/pages/` | Download, news, privacy, about and docs pages, shared by both languages |
-| `src/components/chrome/` | Header, navigation, news bar, footer and the icon sprite |
-| `src/components/ui/` | Buttons, window frames, pill titles, flowers, icons |
-| `src/i18n/` | The words, one file per language |
-| `src/content/` | The privacy and about pages and offline copies of the news, in Markdown; `docs/` is copied by the build |
-| `src/scripts/` | The Motion switch, the typing hero, reveals, confetti and the visit count |
-| `src/server/` | Database schema, cookieless counter, rate limits, daily housekeeping, admin sign-in and news |
-| `src/styles/` | Tokens, base, components, sections and motion |
-| `db/migrations/` | Database migrations (Drizzle) |
-| `scripts/` | The release reader, the migrations runner, the share images and the checks |
+| Path                     | What's there                                                                                                   |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| `src/pages/`             | Pages; `ja/` holds the Japanese ones, `admin/` the admin panel. `api/` is the visit counter and the daily cron |
+| `src/components/home/`   | The home page's sections                                                                                       |
+| `src/components/pages/`  | Download, news, privacy, about and docs pages, shared by both languages                                        |
+| `src/components/chrome/` | Header, navigation, news bar, footer and the icon sprite                                                       |
+| `src/components/ui/`     | Buttons, window frames, pill titles, flowers, icons                                                            |
+| `src/i18n/`              | The words, one file per language                                                                               |
+| `src/content/`           | The privacy and about pages and offline copies of the news, in Markdown; `docs/` is copied by the build        |
+| `src/scripts/`           | The Motion switch, the typing hero, reveals, confetti and the visit count                                      |
+| `src/server/`            | Database schema, cookieless counter, rate limits, daily housekeeping, admin sign-in and news                   |
+| `src/styles/`            | Tokens, base, components, sections and motion                                                                  |
+| `db/migrations/`         | Database migrations (Drizzle)                                                                                  |
+| `scripts/`               | The release reader, the migrations runner, the share images and the checks                                     |
 
 Work on `dev`; `main` deploys production. Secrets live only in Vercel and `.env.local` (see `.env.example`).
 
